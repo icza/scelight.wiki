@@ -1,0 +1,1 @@
+This page is about setting up your environment to run and make changes to the development version of Scelight locally on your computer. To contribute to the Scelight project, you should first read the Way of Contributions page.
