@@ -6,7 +6,7 @@ You can clone your forked project, and you can make changes to it, commit them a
 
 Read the [Environment Setup](https://github.com/icza/scelight/wiki/Environment-Setup) page how to set up your environment to run and make changes to the development version of Scelight locally on your computer.
 
-Once you're done with your edits, commits and pushes, make a new pull request, requesting to pull your commits into the Scelight project.
+Once you're done with your changes, commits and pushes, make a new pull request, requesting to pull your commits into the Scelight project.
 
 Trusted contributors may become _collaborators_ of the main Scelight project, and so they can commit and push changes to the main Scelight project directly.
 
