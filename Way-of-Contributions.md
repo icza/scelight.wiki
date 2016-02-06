@@ -1,0 +1,11 @@
+This page details the way how You can make contributions to the Scelight project.
+
+If you want to contribute code, you can fork the project which will create a copy of this project under your github user. You will have full access to your fork.
+
+You can clone your forked project, and you can make changes to it, commit them and push them to your forked project.
+
+Read the [Environment Setup](https://github.com/icza/scelight/wiki/Environment-Setup) page how to set up your environment to run and make changes to the development version of Scelight locally on your computer.
+
+Once you're done with your edits, commits and pushes, make a new pull request, requesting to pull your commits into the Scelight project.
+
+Trusted contributors may gain contributor role to the main Scelight project, and so they may commit and push changes to the main Scelight project directly.
