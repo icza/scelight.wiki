@@ -10,7 +10,7 @@ In Eclipse, right click on the project => Properties -> Java Code Style => Code 
 
 In Eclipse, right click on the project => Properties -> Java Code Style => Formatter. Import the `eclipse/Icza-format-style.xml` file.
 
-Note that you should always format your code (e.g. `CTRL+F` to format current file) according to the formatting rules defined in `eclipse/Icza-format-style.xml`.
+Note that you should always format your code (e.g. right click => Source => Format or `CTRL+SHIFT+F` to format current file) according to the formatting rules defined in `eclipse/Icza-format-style.xml`.
 
 Also note that the Scelight project has strict rules about javadocs. **Complete Javadoc is required for everywhere, for everything.** You can view these in Properties => Java compiler => Javadoc. For example it will result in compile-time errors if
 - javadoc is missing (even for `private` tags)
