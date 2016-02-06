@@ -12,4 +12,4 @@ Trusted contributors may become _collaborators_ of the main Scelight project, an
 
 Things to keep in mind:
 
-- Make sure there is an Issue created to the enhancement / bug your working on.
+- Make sure there is an Open [Issue](https://github.com/icza/scelight/issues) created to the enhancement / bug your working on, and that you let everyone know that your working on it by commenting on the issue properly.
