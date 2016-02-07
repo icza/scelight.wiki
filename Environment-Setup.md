@@ -16,4 +16,6 @@ Also note that the Scelight project has strict rules about javadocs. **Complete 
 - javadoc is missing (even for `private` tags)
 - the javadoc is malformed
 
+Check out existing code in the Scelight repo for examples.
+
 You can run Scelight by right clicking on `Scelight.launch` or `Scelight-dev.launch` files, then choose `Run as`. The latter one launches Scelight in developer mode, which also prints all log messages to the console too.
