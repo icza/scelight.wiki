@@ -8,7 +8,7 @@ Read the [Environment Setup](https://github.com/icza/scelight/wiki/Environment-S
 
 Once you're done with your changes, commits and pushes, make a new pull request, requesting to pull your commits into the Scelight project.
 
-Trusted contributors may become _collaborators_ of the main Scelight project, and so they can commit and push changes to the main Scelight project directly.
+Trusted contributors may become _collaborators_ of the main Scelight project, and so they can commit and push changes to the main Scelight repository directly.
 
 Things to keep in mind:
 
