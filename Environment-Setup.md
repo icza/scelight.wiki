@@ -4,7 +4,7 @@ _This page is about setting up your environment to run and make changes to the d
 
 Once you have a Scelight clone in your computer, you can import it as an existing project into your Eclipse workspace.
 
-Java 7 (JRE) is required to run Scelight. Java 7 (JDK) is required to generate developer Javadoc.
+**Java 7** (JRE) is required to run Scelight. Java 7 (JDK) is required to generate developer Javadoc. You may use Java 8 or higher versions too, but **the code must compile and run win Java 7** without issues.
 
 In Eclipse, right click on the project => Properties -> Java Code Style => Code Templates. Import the `eclipse/Icza-codetemplates.xml` file.
 
